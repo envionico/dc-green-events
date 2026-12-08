@@ -1,40 +1,39 @@
 {
   "https://caseytrees.org/get-involved/volunteer-events/": {
-    "hash": "f8d23c5f222796af794c821de7ac2ea1046d923ada5f12b362f01690eafb51ac",
+    "hash": "491ded65cf395123182f043f14ad7b3cdb9df678d0dc99118c9cd350dcef4699",
     "dates": [
       "dec 8",
-      "dec 12"
+      "dec 12",
+      "dec 18"
     ],
-    "checked": "2026-12-01"
+    "checked": "2026-12-08"
   },
   "https://www.anacostiaws.org/events/": {
-    "hash": "1d484088437eb865e0934d46ff4e4cb1830436eb5dd1c4f2e8b16e590f7c3ead",
+    "hash": "2b3931eeca7370e3c7860e6205675777c94a230fb167a56221d8a156a7563630",
     "dates": [
-      "december 4",
+      "december 12",
+      "january 22, 2027",
+      "december 18",
       "december 19",
-      "december 5",
-      "december 7",
-      "december 12"
+      "january 16, 2027"
     ],
-    "checked": "2026-12-01"
+    "checked": "2026-12-08"
   },
   "https://potomac.org/events": {
-    "hash": "d1fafd49e07ccbbfe3431b7b0cb304e631e00641bd75f8674988d616e24feb36",
+    "hash": "e407dfb4d7ef66f4d85ef8775ce70f24e1542b55ccad13fd5949b114ce0ffca9",
     "dates": [
       "jan 16",
       "january 16, 2027"
     ],
-    "checked": "2026-12-01"
+    "checked": "2026-12-08"
   },
   "https://www.kingmanisland.com/calendar": {
-    "hash": "2892b45e6edf91a2020c3acbdc255589688d19389a021e46306c17d24d93f074",
+    "hash": "f2c79e50d144452c4e14e0cbb2c613ca5e53fc85193c1c5edf38a8011186e090",
     "dates": [
       "oct 14",
       "dec 14",
       "oct 14, 2026",
       "dec 14, 2026",
-      "dec 5",
-      "december 5, 2026",
       "jan 9",
       "january 9, 2027",
       "feb 6",
@@ -49,6 +48,8 @@
       "june 5, 2027",
       "jul 3",
       "july 3, 2027",
+      "dec 5",
+      "december 5, 2026",
       "nov 21",
       "november 21, 2026",
       "nov 14",
@@ -100,11 +101,9 @@
       "aug 5",
       "august 5, 2026",
       "aug 3",
-      "august 3, 2026",
-      "aug 1",
-      "august 1, 2026"
+      "august 3, 2026"
     ],
-    "checked": "2026-12-01"
+    "checked": "2026-12-08"
   },
   "https://www.anacostiariverkeeper.org/events-calendar/": {
     "hash": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
@@ -114,13 +113,13 @@
   "https://www.rockcreekconservancy.org/calendar": {
     "hash": "728a4e9a53098f16feed94c8ff3978f2b4d6cb463d34ae1358bedfd9dc0ba4ec",
     "dates": [],
-    "checked": "2026-12-01"
+    "checked": "2026-12-08"
   },
   "https://doee.dc.gov/events": {
     "hash": "d4d376172c375b8f27deb9c71a5b19666d5ce31afd2105dcb009c971ab0cc746",
     "dates": [
       "2026-12-10"
     ],
-    "checked": "2026-12-01"
+    "checked": "2026-12-08"
   }
 }
