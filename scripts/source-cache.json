@@ -1,23 +1,21 @@
 {
   "https://caseytrees.org/get-involved/volunteer-events/": {
-    "hash": "491ded65cf395123182f043f14ad7b3cdb9df678d0dc99118c9cd350dcef4699",
+    "hash": "fa2f7601ea36ac5aae1da094f94cf803c20380f819569c3a0c2461afc4a7a42c",
     "dates": [
-      "dec 8",
-      "dec 12",
-      "dec 18"
+      "dec 18",
+      "jan 15"
     ],
-    "checked": "2026-12-08"
+    "checked": "2026-12-15"
   },
   "https://www.anacostiaws.org/events/": {
-    "hash": "2b3931eeca7370e3c7860e6205675777c94a230fb167a56221d8a156a7563630",
+    "hash": "aab8800a75c36958463e57501461a7c241fa383f8f5b2b9df8c40ec747deee42",
     "dates": [
-      "december 12",
-      "january 22, 2027",
       "december 18",
+      "january 22, 2027",
       "december 19",
       "january 16, 2027"
     ],
-    "checked": "2026-12-08"
+    "checked": "2026-12-15"
   },
   "https://potomac.org/events": {
     "hash": "e407dfb4d7ef66f4d85ef8775ce70f24e1542b55ccad13fd5949b114ce0ffca9",
@@ -25,15 +23,11 @@
       "jan 16",
       "january 16, 2027"
     ],
-    "checked": "2026-12-08"
+    "checked": "2026-12-15"
   },
   "https://www.kingmanisland.com/calendar": {
-    "hash": "f2c79e50d144452c4e14e0cbb2c613ca5e53fc85193c1c5edf38a8011186e090",
+    "hash": "a3f24c28a6ec0203e037e6fe8b08c6c00ac52c5706cd8a460de9be270cb3e29e",
     "dates": [
-      "oct 14",
-      "dec 14",
-      "oct 14, 2026",
-      "dec 14, 2026",
       "jan 9",
       "january 9, 2027",
       "feb 6",
@@ -70,6 +64,10 @@
       "october 20, 2026",
       "oct 17",
       "october 17, 2026",
+      "oct 14",
+      "dec 14",
+      "oct 14, 2026",
+      "dec 14, 2026",
       "oct 4",
       "october 4, 2026",
       "oct 3",
@@ -99,11 +97,9 @@
       "aug 6",
       "august 6, 2026",
       "aug 5",
-      "august 5, 2026",
-      "aug 3",
-      "august 3, 2026"
+      "august 5, 2026"
     ],
-    "checked": "2026-12-08"
+    "checked": "2026-12-15"
   },
   "https://www.anacostiariverkeeper.org/events-calendar/": {
     "hash": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
@@ -113,13 +109,11 @@
   "https://www.rockcreekconservancy.org/calendar": {
     "hash": "728a4e9a53098f16feed94c8ff3978f2b4d6cb463d34ae1358bedfd9dc0ba4ec",
     "dates": [],
-    "checked": "2026-12-08"
+    "checked": "2026-12-15"
   },
   "https://doee.dc.gov/events": {
-    "hash": "d4d376172c375b8f27deb9c71a5b19666d5ce31afd2105dcb009c971ab0cc746",
-    "dates": [
-      "2026-12-10"
-    ],
-    "checked": "2026-12-08"
+    "hash": "edc1e3be2e2f37c021ce75a6bfa4e033e17801260e533f944d9e84392094e217",
+    "dates": [],
+    "checked": "2026-12-15"
   }
 }
