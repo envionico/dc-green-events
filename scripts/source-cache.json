@@ -1,12 +1,15 @@
 {
   "https://caseytrees.org/get-involved/volunteer-events/": {
-    "hash": "b0e288d8b51b328c54f4b1441120f5680cd92d52e17f620d5c3bdae29d5208ce",
+    "hash": "3bef173468aa46b3558ea03a7e6e0136e36c099315a2066f99b7d390345c0ff8",
     "dates": [
       "jan 15",
       "jan 18",
-      "jan 21"
+      "jan 21",
+      "jan 23",
+      "feb 20",
+      "mar 13"
     ],
-    "checked": "2026-12-21"
+    "checked": "2026-12-28"
   },
   "https://www.anacostiaws.org/events/": {
     "hash": "d516b3a9ca7dcc474a19a9023e9203ab93ed56dd9b87c43b8b59bcbc62f66939",
@@ -14,7 +17,7 @@
       "january 16, 2027",
       "january 22, 2027"
     ],
-    "checked": "2026-12-21"
+    "checked": "2026-12-28"
   },
   "https://potomac.org/events": {
     "hash": "e407dfb4d7ef66f4d85ef8775ce70f24e1542b55ccad13fd5949b114ce0ffca9",
@@ -22,13 +25,15 @@
       "jan 16",
       "january 16, 2027"
     ],
-    "checked": "2026-12-21"
+    "checked": "2026-12-28"
   },
   "https://www.kingmanisland.com/calendar": {
-    "hash": "63adf20dfec56290aec7ec52f0d93c771ed3599f3f994e49af5dbeea2d6ee926",
+    "hash": "dc95b1f6e8f434656feccf76fcd426b2e3df26edf93e48331c4069c36b1c15de",
     "dates": [
       "jan 9",
       "january 9, 2027",
+      "jan 10",
+      "january 10, 2027",
       "jan 16",
       "january 16, 2027",
       "feb 6",
@@ -37,8 +42,12 @@
       "february 20, 2027",
       "mar 6",
       "march 6, 2027",
+      "mar 20",
+      "march 20, 2027",
       "apr 3",
       "april 3, 2027",
+      "apr 17",
+      "april 17, 2027",
       "may 1",
       "may 1, 2027",
       "jun 5",
@@ -102,7 +111,7 @@
       "aug 5",
       "august 5, 2026"
     ],
-    "checked": "2026-12-21"
+    "checked": "2026-12-28"
   },
   "https://www.anacostiariverkeeper.org/events-calendar/": {
     "hash": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
@@ -110,13 +119,13 @@
     "checked": "2026-10-26"
   },
   "https://www.rockcreekconservancy.org/calendar": {
-    "hash": "15f6baa2e6547230bf627594e5407d950f0284def74f5e26a65f1dcd214af939",
+    "hash": "6711d207023dc3d578ce3fcd7f5657747456aaa5fe45b9afa4b9824b0ca9f60e",
     "dates": [],
-    "checked": "2026-12-21"
+    "checked": "2026-12-28"
   },
   "https://doee.dc.gov/events": {
     "hash": "ddd7db1ec2cde3c0c1ac604ae4810e01c02e64ae6250521905d5fbdd5eda75ad",
     "dates": [],
-    "checked": "2026-12-21"
+    "checked": "2026-12-28"
   }
 }
